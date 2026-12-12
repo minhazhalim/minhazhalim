@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Minhaz Halim</h1>
 <h3 align="center">A passionate self-taught frontend developer from Bangladesh</h3>
 
-- 🌱 I’m currently learning **React.js**
+- 🌱 I’m currently learning **MongoDB**
 
 - 👨‍💻 All of my projects are available at [www.github.com/minhazhalim](www.github.com/minhazhalim)
 
